@@ -99,7 +99,7 @@
         Mon – Sat: 9:00 AM – 7:00 PM IST
       </p>
       <div class="actions">
-        <a class="btn btn-wa js-wa" href="#whatsapp">WhatsApp Order</a>
+        <a class="btn btn-wa" href="whatsapp://send?phone=917661808596&amp;text=Hello%20S%20%26%20Y%20COMPANY%2C%20I%20would%20like%20to%20place%20a%20Coca-Cola%20order.">WhatsApp Order</a>
         <a class="btn btn-call" href="tel:+917661808596">Call Now</a>
         <a class="btn btn-mail" href="mailto:orders@example.com">Email</a>
       </div>
@@ -108,15 +108,6 @@
     <p class="foot">&copy; 2027 S &amp; Y COMPANY, Chennai</p>
   </div>
 
-  <a class="wa-float js-wa" href="#whatsapp">Chat on WhatsApp</a>
-
-  <script>
-    const phone = "917661808596";
-    const msg = encodeURIComponent("Hello S & Y COMPANY, I would like to place a Coca-Cola order.");
-    const waLink = "https://" + "wa." + "me/" + phone + "?text=" + msg;
-    document.querySelectorAll(".js-wa").forEach((el) => {
-      el.href = waLink;
-    });
-  </script>
+  <a class="wa-float" href="whatsapp://send?phone=917661808596&amp;text=Hello%20S%20%26%20Y%20COMPANY%2C%20I%20would%20like%20to%20place%20a%20Coca-Cola%20order.">Chat on WhatsApp</a>
 </body>
 </html>
